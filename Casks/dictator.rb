@@ -5,7 +5,7 @@ cask "dictator" do
   url "https://github.com/itndot/dictator/releases/download/v#{version}/Dictator-#{version}.dmg"
   name "Dictator"
   desc "Offline voice dictation: press a key, speak, text appears in the active field"
-  homepage "https://github.com/itndot/dictator"
+  homepage "https://dictator.itndot.com"
 
   livecheck do
     url :url
