@@ -1,6 +1,6 @@
 cask "dictator" do
-  version "0.5.0"
-  sha256 "8370de29fba51090b1d96e25892499bccdf5ca11f2dd7154c40a140f1e176b11"
+  version "0.5.1"
+  sha256 "f58f98de63f05213e6550e14930f31904bbad74996dcd9eb04ae918d41eb8d14"
 
   url "https://github.com/itndot/dictator/releases/download/v#{version}/Dictator-#{version}.dmg"
   name "Dictator"
